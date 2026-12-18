@@ -1,0 +1,6 @@
+{
+  "name": "LUSTRE HAIR SPA",
+  "description": "LUSTRE HAIR SPA — The Art of Beautiful Hair. Where Luxury Meets the Art of Hair Care.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
